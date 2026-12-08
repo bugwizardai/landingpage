@@ -7,17 +7,17 @@
     <meta name="description" content="Something amazing is coming! BugWizard AI - The next generation of AI-powered QA automation for Azure DevOps & JIRA.">
     <meta name="keywords" content="BugWizard, AI, Azure DevOps, JIRA, Bug Tracking, QA, Coming Soon">
     <meta name="author" content="BugWizard AI">
-    
+
     <!-- Open Graph -->
     <meta property="og:title" content="Coming Soon - BugWizard AI">
     <meta property="og:description" content="Something amazing is coming! AI-powered QA automation for Azure DevOps & JIRA.">
     <meta property="og:type" content="website">
-    
+
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-    
+
     <style>
         /* CSS Variables */
         :root {
@@ -67,7 +67,7 @@
             left: 0;
             right: 0;
             bottom: 0;
-            background: 
+            background:
                 radial-gradient(ellipse at 20% 20%, rgba(99, 102, 241, 0.15) 0%, transparent 50%),
                 radial-gradient(ellipse at 80% 80%, rgba(139, 92, 246, 0.1) 0%, transparent 50%),
                 radial-gradient(ellipse at 50% 50%, rgba(168, 85, 247, 0.05) 0%, transparent 70%);
@@ -583,11 +583,13 @@
             font-size: 1.25rem;
         }
     </style>
+    <link rel="canonical" href="https://bugwizard.in/coming-soon.html" />
+    <link rel="stylesheet" href="cupertino.css">
 </head>
 <body>
     <!-- Background Effects -->
     <div class="bg-gradient"></div>
-    
+
     <!-- Floating Particles -->
     <div class="particles">
         <div class="particle"></div>
@@ -615,7 +617,7 @@
     <div class="content">
         <!-- Logo -->
         <div class="logo">
-            <span class="logo-icon">🧙‍♂️</span>
+            <img class="logo-icon" src="Logo.png" alt="">
             <span class="logo-text">BugWizard AI</span>
         </div>
 
@@ -630,7 +632,7 @@
 
         <!-- Description -->
         <p class="description">
-            We're working on exciting new features to make your QA workflow even more magical. 
+            We're working on exciting new features to make your QA workflow even more magical.
             Stay tuned for the next evolution of AI-powered bug tracking!
         </p>
 
@@ -745,21 +747,21 @@
         document.getElementById('newsletterForm').addEventListener('submit', function(e) {
             e.preventDefault();
             const email = document.getElementById('emailInput').value;
-            
+
             // Store email in localStorage (demo purposes)
             let subscribers = JSON.parse(localStorage.getItem('bugwizard_subscribers') || '[]');
             if (!subscribers.includes(email)) {
                 subscribers.push(email);
                 localStorage.setItem('bugwizard_subscribers', JSON.stringify(subscribers));
             }
-            
+
             // Show toast
             const toast = document.getElementById('toast');
             toast.classList.add('show');
-            
+
             // Clear input
             document.getElementById('emailInput').value = '';
-            
+
             // Hide toast after 4 seconds
             setTimeout(() => {
                 toast.classList.remove('show');
@@ -771,7 +773,7 @@
             const particles = document.querySelectorAll('.particle');
             const x = e.clientX / window.innerWidth;
             const y = e.clientY / window.innerHeight;
-            
+
             particles.forEach((particle, index) => {
                 const speed = (index + 1) * 0.5;
                 const offsetX = (x - 0.5) * speed * 20;
@@ -786,7 +788,7 @@
             toast.querySelector('span:last-child').textContent = '🚀 BugWizard AI will be available in very soon!';
             toast.querySelector('.toast-icon').textContent = '⏰';
             toast.classList.add('show');
-            
+
             setTimeout(() => {
                 toast.classList.remove('show');
                 // Reset toast text
